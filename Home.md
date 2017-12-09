@@ -10,7 +10,7 @@ CodeJohnny's XML templates support **Typed Properties**, **Variables**, **Method
 - **Built-in tags** are included, like `{pluraldataclass}`, `{primarykey}`, and others, with 
 - **Global properties** defined in `globalproperties.xml.`
 
-*See [Getting Started](Getting Started) for instructions on installing CodeJohnny*
+*See [Getting Started](Getting-Started) for instructions on installing CodeJohnny*
 
 ## Sample Template
 
