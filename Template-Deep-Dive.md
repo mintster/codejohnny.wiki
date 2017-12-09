@@ -15,11 +15,11 @@ CodeJohnny XML templates have the following types of tags.
 
 CodeJohnny Template tags are parsed in the following order.
 
-1. -- Method tags in form of `{{~ method1 }}`, `{{~ method2 }}`
-2. -- CodeJohnny base properties - `{baseclass}`, `{dataclass}`, `{lowerpluraldataclass}`, etc
-3. -- Custom properties from template.xml file - `{var1}`, `{var2}`, etc
-4. -- Global properties from `/config/globalproperties.xml` - `{global1}`, `{global2}`, etc
-5. -- Mustache regions `{{# listname }}{{/ listname }}`
+1. Method tags in form of `{{~ method1 }}`, `{{~ method2 }}`
+2. CodeJohnny base properties - `{baseclass}`, `{dataclass}`, `{lowerpluraldataclass}`, etc
+3. Custom properties from template.xml file - `{var1}`, `{var2}`, etc
+4. Global properties from `/config/globalproperties.xml` - `{global1}`, `{global2}`, etc
+5. Mustache regions `{{# listname }}{{/ listname }}`
 
 ## CodeJohnnyUtils
 

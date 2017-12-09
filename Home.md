@@ -29,15 +29,17 @@ Here is a sample template which creates a POJO from a MySQL Datasource, typicall
 	<properties>
 		<property name="packagename" 
 		        value="com.nixmash.jangles.dto"
-			  description="POJO Package Name. ex: '[com.nixmash.dto].UserDTO'" />
+			  description="POJO Package. ex: '[com.nixmash.dto].UserDTO'" />
 	</properties>
 	<methods>
 		<method name="propertyloop" 
-		    method="propertyLoop" type="com.codejohnny.templates.java.pojo.Pojo"
+		    method="propertyLoop" 
+		    type="com.codejohnny.templates.java.pojo.Pojo"
 			pattern="public int userId;" />
 		<method name="gettersetterloop" 
-		    method="gettersetterLoop" type="com.codejohnny.templates.java.pojo.Pojo"
-			pattern="public void setName(String name)...public String getName()..." />		
+		    method="gettersetterLoop" 
+		    type="com.codejohnny.templates.java.pojo.Pojo"
+			pattern="public void setName(String name)..." />		
 	</methods>
 	<content><![CDATA[
 

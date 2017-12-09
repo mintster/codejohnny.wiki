@@ -20,7 +20,7 @@ Our Template XML Code is a Java Method and represented as simply this.
 
 We define that method in the XML Template header `< methods />` area like this. The *type* property is our full Class Name.
 
-```
+```xml
 <methods>
 	<method name="propertyloop" 
         method="propertyLoop" 

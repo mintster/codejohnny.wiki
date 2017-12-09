@@ -4,7 +4,7 @@ In [Getting Started](Getting-Started) we generated a simple POJO with CodeJohnny
 
 If you recall from the [Home](Home) page we mentioned that CodeJohnny was originally designed to generate JDBC boilerplate code, so it excels in patterns like the following:
 
-```
+```java
 private void populateUser(ResultSet rs, User user) throws SQLException {
     user.setUserId(rs.getLong("user_id"));
     user.setFirstName(rs.getString("first_name"));
@@ -14,15 +14,16 @@ private void populateUser(ResultSet rs, User user) throws SQLException {
 
 The template code for the above `populateUser()` method looks like this:
 
-```
-private void populate{dataclass}(ResultSet rs, {dataclass} {lowerdataclass}) throws SQLException {
+```java
+private void populate{dataclass}(ResultSet rs, {dataclass} {lowerdataclass}) 
+            throws SQLException {
     {{~populateloop}}
 }
 ```
 
 Here we see CodeJohnny template tag parsing in action, where `{dataclass}` is **User** and defined in the template header along with the MySQL table we're using to populate our POJO, `codejohnny_users` in the database with the connection name `mysql.codejohnnydb`.
 
-```
+```xml
 <dataclass>User</dataclass>
 <datatable>codejohnny_users</datatable>
 <connection>mysql.codejohnnydb</connection>

@@ -4,7 +4,7 @@ CodeJohnny parses templates similarly to Mustache, but it does so by its own log
 
 First, here is an example of using Mustache in a CodeJohnny Template. Mustache is effective here to employ logic operations to control output. We define **doPopulate** as a property in our Template Header as a Boolean, so if false none of the code inside the Mustache tags is generated.
 
-```
+```java
 {{#doPopulate}}
     private void populate{dataclass}(ResultSet rs, {dataclass} {lowerdataclass}) throws SQLException {
     {{~populateloop}}
@@ -15,7 +15,7 @@ First, here is an example of using Mustache in a CodeJohnny Template. Mustache i
 
 Here is the header `doPopulate` property used with Mustache in this example.
 
-```
+```xml
 <properties>
     ...
     <property name="doPopulate" value="true" type="java.lang.Boolean"
