@@ -1,4 +1,4 @@
-## Welcome to the CodeJohnny Wiki!
+***Welcome to the CodeJohnny Wiki!***
 
 CodeJohnny is a template-based Code Generation Application where you populate `{{mustache-like}}` tags in pure Java. CodeJohnny can generate code in any language for things like data retrieval, SQL Scripts and Procedures, POJOs and Builder patterns. 
 
@@ -19,46 +19,40 @@ Here is a sample template which creates a POJO from a MySQL Datasource, typicall
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <template>
-	<name>Create Container Object Class</name>
+	<name>Create Simple POJO</name>
 	<description>
-		Creates Container Object from MySql or PostreSQL table
+		Creates POJO from MySql table
 	</description>
-	<dataclass>JsonTwitterUser</dataclass>
-	<datatable>z_tweets_users</datatable>
+	<dataclass>User</dataclass>
+	<datatable>codejohnny_users</datatable>
 	<connection>mysql.codejohnnydb</connection>
 	<properties>
-		<property name="packagename" value="com.nixmash.jangles.dto"
+		<property name="packagename" 
+		        value="com.nixmash.jangles.dto"
 			  description="POJO Package Name. ex: '[com.nixmash.dto].UserDTO'" />
 	</properties>
 	<methods>
-		<method name="propertyloop" method="propertyLoop" type="com.codejohnny.templates.java.pojo.Pojo"
+		<method name="propertyloop" 
+		    method="propertyLoop" type="com.codejohnny.templates.java.pojo.Pojo"
 			pattern="public int userId;" />
-		<method name="gettersetterloop" method="gettersetterLoop" type="com.codejohnny.templates.java.pojo.Pojo"
+		<method name="gettersetterloop" 
+		    method="gettersetterLoop" type="com.codejohnny.templates.java.pojo.Pojo"
 			pattern="public void setName(String name)...public String getName()..." />		
 	</methods>
 	<content><![CDATA[
 
 package {packagename};
 
-import java.sql.Timestamp;
-import java.sql.Date;
-import java.sql.Time;
-import java.math.BigDecimal;
-
 public class {dataclass} {
 
 	public {dataclass}() {}
 
 	// region properties
-
 	{{~propertyloop}}
-
 	// endregion
 
 	// region getters/setters
-
 	{{~gettersetterloop}}
-
 	// endregion
 
 }
@@ -68,18 +62,12 @@ public class {dataclass} {
 </template>
 ```
 
-## Project Structure
+## Pure Java Template-based Code Generation
 
-Since CodeJohnny is a pure Java Code Generation platform you will want to work with the project open to add or modify templates. Here is the project layout shown in IntelliJ IDEA.
-
-![CodeJohnny Project Layout](http://codejohnny.com/x/wiki/cj1208a.png)
-
-## Java and Template Association
-
-Each CodeJohnny XML Template has its own Java Class, where you can add custom methods and typed properties to add logic controls. Here we see that corollary.
+With CodeJohnny you are generating code using pure Java. Each CodeJohnny XML Template has its own Java Class as you can see from the project file layout below. The custom methods and typed properties you write in your Java Class control the code generated in the template.
 
 ![CodeJohnny Template and associated Java Class](http://codejohnny.com/x/wiki/cj1208b.png)
 
-*continued...*
+*Continue on to [Getting Started](Getting-Started)*
 
  
