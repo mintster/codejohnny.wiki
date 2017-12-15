@@ -40,4 +40,4 @@ CodeJohnny is built with Gradle, so simply build as usual with `$ gradle clean b
 
 To create an Executable Jar use the`fatJar` Gradle task, or `$ gradle clean build fatJar.`
 
-*Continue on to [Licensing and Support](Licensing-and-Support)
+*Continue on to [Working Examples](Working-Examples)*
