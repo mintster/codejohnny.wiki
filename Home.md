@@ -1,5 +1,7 @@
 ***Welcome to the CodeJohnny Wiki!***
 
+*Visit the **[CodeJohnny Website](http://codejohnny.daveburkevt.com)** for examples and more information.*
+
 CodeJohnny is a template-based Code Generation Application where you populate `{{mustache-like}}` tags in pure Java. CodeJohnny can generate code in any language for things like data retrieval, SQL Scripts and Procedures, POJOs and Builder patterns. 
 
 CodeJohnny's XML templates support **Typed Properties**, **Variables**, **Methods** and **Mustache Parsing**. 
@@ -68,7 +70,7 @@ public class {dataclass} {
 
 With CodeJohnny you are generating code using pure Java. Each CodeJohnny XML Template has its own Java Class as you can see from the project file layout below. The custom methods and typed properties you write in your Java Class control the code generated in the template.
 
-![CodeJohnny Template and associated Java Class](http://codejohnny.com/x/wiki/cj1208b.png)
+![CodeJohnny Template and associated Java Class](http://codejohnny.daveburkevt.com/x/wiki/cj1208b.png)
 
 *Continue on to [Getting Started](Getting-Started)*
 

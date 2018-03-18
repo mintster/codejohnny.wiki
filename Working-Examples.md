@@ -1,4 +1,4 @@
-You will find many working examples of CodeJohnny at [CodeJohnny.com](http://codejohnny.com/examples). Examples include patterns like:
+You will find many working examples of CodeJohnny at [the CodeJohnny Website](http://codejohnny.daveburkevt.com). Examples include patterns like:
 
 - Creating POJOs
 - Builder Pattern
